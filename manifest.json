@@ -200,6 +200,17 @@
       "active": true
     },
     {
+      "name": "t2_dashbord_classic",
+      "version": "1.0.0",
+      "author": "wohax",
+      "description": "Колодцы обычные с картой в стиле T2",
+      "types": ["board"],
+      "preview": "https://raw.githubusercontent.com/JCarTools/t2_dashbord_classic/refs/heads/main/t2_dashbord_classic.png",
+      "zip": "https://github.com/JCarTools/t2_dashbord_classic/archive/refs/heads/master.zip",
+      "updated_at": "2026-03-31T12:00:00Z",
+      "active": true
+    },
+    {
       "name": "default_hud_txl",
       "version": "1.0.0",
       "author": "wohax",
