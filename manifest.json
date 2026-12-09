@@ -216,7 +216,7 @@
       "author": "wohax",
       "description": "Парящая карта для Т1 на приборке",
       "types": ["board"],
-      "preview": "https://raw.githubusercontent.com/JCarTools/t1_mini_map/refs/heads/main/t2_dashbord_classic.png",
+      "preview": "https://raw.githubusercontent.com/JCarTools/t1_mini_map/refs/heads/main/t1_mini_map.png",
       "zip": "https://github.com/JCarTools/t1_mini_map/archive/refs/heads/master.zip",
       "updated_at": "2026-03-31T12:00:00Z",
       "active": true
